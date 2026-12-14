@@ -46,7 +46,7 @@
     "aws-jwt-verify": "^4.0.0",
     "constructs": "^10.3.0",
     "deploy-time-build": "^0.3.17",
-    "node-html-parser": "^6.1.13",
+    "node-html-parser": "^9.0.22",
     "sanitize-html": "^2.13.0",
     "@smithy/node-http-handler": "^4.0.4",
     "source-map-support": "^0.5.21",
